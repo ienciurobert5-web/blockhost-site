@@ -1,13 +1,7 @@
-# BlockHost website
+# BlockHost
 
-Static project website for BlockHost.
+BlockHost is an independent Windows desktop application for managing Minecraft Java Edition servers.
 
-## GitHub Pages
-1. Open **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**.
-3. Select **main** and **/(root)**, then save.
-4. Wait for GitHub Pages to publish.
+This repository contains the source files for the BlockHost project website. The application source code will be maintained separately.
 
-Website: https://ienciurobert5-web.github.io/blockhost-site/
-
-This is an independent project and is not affiliated with Mojang or Microsoft.
+BlockHost is not affiliated with or endorsed by Mojang or Microsoft.
